@@ -1,8 +1,8 @@
 # IRON ROUND — Boxing Club
 
-**Built to Fight. Train with Purpose.**
+![IRON ROUND — Boxing Club](./public/img.png)
 
-IRON ROUND es una landing page conceptual para un club de boxeo
+IRON ROUND es una landing page para un club de boxeo
 
 ## Overview
 
@@ -54,7 +54,6 @@ Verificar el código:
 ```bash
 npm run lint
 ```
-
 
 ---
 
