@@ -1,9 +1,5 @@
 # IRON ROUND — Boxing Club
 
-![IRON ROUND — Boxing Club](./public/img.png)
-
-IRON ROUND es una landing page para un club de boxeo
-
 ## Overview
 
 La plataforma permite explorar las disciplinas deportivas, conocer las modalidades de entrenamiento, consultar membresías y solicitar información sobre el club.
@@ -58,3 +54,5 @@ npm run lint
 ---
 
 **IRON ROUND — BOXING CLUB**
+
+![IRON ROUND — Boxing Club](./public/img.png)
